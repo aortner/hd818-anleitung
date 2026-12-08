@@ -13,10 +13,10 @@ Ob die Begriffe zur deutschen Oberfläche am Terminal passen, ist noch offen (Sp
 | Vehicle information | Fahrzeugdaten | Fahrzeuginformationen | ja |
 | Measurement information | Maße | Messinformationen | ja |
 | Control information | Lenkeinstellungen | Steuerungsinformationen | ja |
-| U-turn parameters | Wendeeinstellungen | Wendeparameter | ja |
-| One-touch U-turn | automatische Wende | Ein-Klick-Wende | ja |
+| Auto U-turn (früher: one-touch U-turn) | automatische Wende | Ein-Klick-Wende | ja |
+| U-turn configuration (früher: U-turn parameters) | Wendeeinstellungen | Wendeparameter | ja |
 | Reference line / navigation line | Referenzlinie / Führungslinie | Referenzlinie / Navigationslinie | |
-| Work mode | Linienart | Arbeitsmodus | ja |
+| Work mode / line type | Linienart | Arbeitsmodus | ja |
 | AB line / A+ line / Curve / Circle | AB-Linie / A+-Linie / Kurve / Kreis | gleich | |
 | Nudge | Feinverschiebung | gleich | |
 | Pass-to-pass line width | Spurabstand | Fahrspurbreite | |
@@ -34,3 +34,31 @@ Ob die Begriffe zur deutschen Oberfläche am Terminal passen, ist noch offen (Sp
 | Three Guarantees Service | Garantie (Herstellerregelung China) | Drei-Garantien-Regelung | |
 | Display terminal | Terminal | Anzeigeterminal | |
 | Steering motor | Lenkmotor | gleich | |
+
+### Neu ab Anleitung V2.0 (Dez. 2026)
+
+| EN (Original) | DE | Alte DE-PDF | Prüfen |
+|---|---|---|---|
+| Device registration | Geräteregistrierung | – | ja |
+| Task management / task list | Aufgabenverwaltung / Aufgabenliste | – | ja |
+| Available / pending / completed (tasks) | verfügbar / anstehend / erledigt | – | ja |
+| New job | Neuer Job | – | ja |
+| Path planning | Pfadplanung | – | ja |
+| Diagonal harrowing | Diagonaleggen | – | ja |
+| Border reserve distance | Randabstand | – | ja |
+| Boundary recording / record boundary | Grenze aufzeichnen | – | ja |
+| Adaptive curve | adaptive Kurve | – | ja |
+| Auxiliary AB line | Hilfs-AB-Linie | – | ja |
+| U-turn recognition | Wendeerkennung | – | ja |
+| Track line (tramline) | Fahrgasse | – | ja |
+| Access path (travel path) | Zufahrtsweg | – | ja |
+| Headland | Vorgewende | – | |
+| Marker / mark | Markierung | – | ja |
+| Nudge / Rotate | Verschieben / Drehen | – | ja |
+| Cross rows | Reihen überspringen | – | ja |
+| Fixed distance output | Ausgabe in festen Abständen | – | ja |
+| Data center / local data / share code | Datenzentrum / lokale Daten / Freigabecode | – | ja |
+| Merge | Zusammenführen | – | ja |
+| Diagnostics | Diagnose | – | ja |
+| Log management | Log-Verwaltung | – | ja |
+| Swath alignment adjustment / implement offset adjustment | Anschluss einstellen / Geräteversatz einstellen | – | ja |

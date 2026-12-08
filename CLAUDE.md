@@ -4,9 +4,9 @@ Benutzerhandbuch **HD818 (Vector Agr / Huida, Software Vectoris Pro)** als Markd
 
 - `hardware/de/README.md`, `hardware/en/README.md` – **Montageanleitung** (aus `hd818_install_eng.pptx`, Folien 1–17; DE-Texte aus `hd818_hardware_install_deu.pdf`), Bilder in `bilder/hw/`, eigenes CSS `tools/style-hw.css`
 - `tools/index.html` – Startseite mit beiden Anleitungen
-- `en/README.md` – Englisch, Grundlage ist `Anleitung_818_eng.docx` (G:\Meine Ablage\AgOpenGps\Infos der Hersteller\VETOR AGR\Anleitung\Software)
+- `en/README.md` – Englisch, Grundlage seit 08.12.2026 ist `HD818_Autosteer system_User manual_V2.0.pdf` (v2.0, Okt. 2026, Oberfläche 1.0.8.17; vom Nutzer geliefert). Bewusste Abweichungen: Spannung 9–30 V (PDF: 9–35 V), Garantie Punkt d gestrichen, eigene Ergänzungen (huidaag-Registrierung, Garantie-Hinweis DE/AT, Dezimalgrad-Hinweis). Vorher Grundlage `Anleitung_818_eng.docx` (v1.0) in G:\Meine Ablage\AgOpenGps\Infos der Hersteller\VETOR AGR\Anleitung\Software
 - `de/README.md` – Deutsch; gleiche Kapitelstruktur wie EN
-- `bilder/` – gemeinsame Bilder (Namen `imageNN` = Reihenfolge in der docx)
+- `bilder/v2/` – Bilder aus der V2.0-PDF (Bildbereiche samt Nummern-Überlagerung per PyMuPDF gerendert, sprechende Namen). In `bilder/` nur noch die Sicherheitssymbole `image4–10`, das Hinweis-Symbol `image34.png` und der geschwärzte App-Screenshot
 - `glossar.md` – feste Begriffe EN↔DE, gilt für jede Änderung
 - `build.ps1` – pandoc → `out/anleitung-de.html` / `-en.html` (Bilder eingebettet); `-Pdf` druckt zusätzlich per Chrome headless zu PDF
 - `tools/clean.lua` – pandoc-Filter für die Erstkonvertierung aus Word (nur bei Neuimport nötig)
