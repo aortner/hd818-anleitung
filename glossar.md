@@ -62,3 +62,19 @@ Ob die Begriffe zur deutschen Oberfläche am Terminal passen, ist noch offen (Sp
 | Diagnostics | Diagnose | – | ja |
 | Log management | Log-Verwaltung | – | ja |
 | Swath alignment adjustment / implement offset adjustment | Anschluss einstellen / Geräteversatz einstellen | – | ja |
+
+### AgOpenWeb / Vector-Brücke (bruecke/, Dez. 2026)
+
+App-Knöpfe bleiben in der EN-Fassung deutsch (App ist nur deutsch), mit englischer Bedeutung in Klammern.
+AgOpenWeb-Begriffe wie in dessen Oberfläche (`i18n/de.json`), in DE mit englischem Namen in Klammern.
+
+| EN | DE | Prüfen |
+|---|---|---|
+| Vector bridge | Vector-Brücke | |
+| Steering angle source | Lenkwinkelquelle | |
+| Encoder (steering wheel) / wheel angle IMU | Encoder (Lenkrad) / Radwinkel-IMU | |
+| Zero point (wheels straight) | Nullpunkt (Räder gerade) | |
+| Current sensor / trip point | Stromsensor / Schwelle | |
+| Display size (dpi) | Anzeigegröße | |
+| Vehicle Configuration / Auto Steer Configuration | Fahrzeugkonfiguration / Autom. Lenkung Konfiguration | |
+| Proportional Gain / Counts Per Degree / Zero WAS | Proportionaler Faktor / Counts pro Grad / LSW nullen | |

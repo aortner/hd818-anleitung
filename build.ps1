@@ -8,10 +8,11 @@ $ErrorActionPreference = 'Stop'
 $root = $PSScriptRoot
 $dest = if ($Web) { Join-Path $root '_site' } else { Join-Path $root 'out' }
 
-# path = source folder and site folder; up = "../" count back to the site root
+# path = source folder and site folder; up = "../" count back to the site root; label = this manual's name
 $docs = @(
-  @{ id = 'anleitung'; path = '';          up = '../';    other = 'hardware/'; label = @{ de = 'Montageanleitung'; en = 'Installation manual' } }
-  @{ id = 'montage';   path = 'hardware/'; up = '../../'; other = '';          label = @{ de = 'Benutzeranleitung'; en = 'User manual' } }
+  @{ id = 'anleitung'; path = '';          up = '../';    label = @{ de = 'Benutzeranleitung'; en = 'User manual' } }
+  @{ id = 'montage';   path = 'hardware/'; up = '../../'; label = @{ de = 'Montageanleitung'; en = 'Installation manual' } }
+  @{ id = 'bruecke';   path = 'bruecke/';  up = '../../'; label = @{ de = 'AgOpenWeb (Vector-Br&uuml;cke)'; en = 'AgOpenWeb (Vector bridge)' } }
 )
 $langs = @{
   de = @{ toc = 'Inhalt';   other = 'en'; otherLabel = 'English' }
@@ -43,11 +44,11 @@ foreach ($d in $docs) {
     $dir = Join-Path $dest "$($d.path)$lang"
     New-Item -ItemType Directory -Force $dir | Out-Null
 
-    # top-right links: other language + the other manual
-    $otherDoc = "$($d.up)$($d.other)$lang/"
+    # top-right links: other language + the other manuals
+    $links = @("<a href=`"../$($l.other)/`">$($l.otherLabel)</a>")
+    foreach ($o in $docs | Where-Object { $_.id -ne $d.id }) { $links += "<a href=`"$($d.up)$($o.path)$lang/`">$($o.label[$lang])</a>" }
     $switch = Join-Path $dest "switch-$($d.id)-$lang.html"
-    Set-Content -Encoding utf8 $switch ("<div class=`"lang`"><a href=`"../$($l.other)/`">$($l.otherLabel)</a> · " +
-      "<a href=`"$otherDoc`">$($d.label[$lang])</a></div>")
+    Set-Content -Encoding utf8 $switch ("<div class=`"lang`">" + ($links -join ' · ') + "</div>")
 
     $args = @((Join-Path $src 'README.md'),
       '--from', 'gfm+yaml_metadata_block', '--to', 'html5', '--standalone',
